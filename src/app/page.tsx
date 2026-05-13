@@ -75,7 +75,7 @@ export default function LandingPage() {
           descriptions: [
             "Speak your thoughts, unlock with a keyphrase, and watch it transcribe in real-time.",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/man-using-digital-tablet-holding-stylus-pen-working-office_169016-48707.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DfbQYnssd7Dhr29w3OwxJRgs8l/uploaded-1778678068438-v9aivj1s.jpg",
         },
         {
           id: "f2",
@@ -94,8 +94,8 @@ export default function LandingPage() {
           imageSrc: "http://img.b2bpic.net/free-photo/businessman-using-his-mobile-phone_53876-40348.jpg",
         },
       ]}
-      title="Smart Features for Daily Living"
-      description="Powerful voice recognition and habit tracking in your pocket."
+      title="welcome to the voice diary thingy! "
+      description="yeah I made this crap just sent ya to see how bad could it be you review real so yeah review it and tell me menega "
     />
   </div>
 
@@ -236,7 +236,7 @@ export default function LandingPage() {
   <div id="contact" data-section="contact">
       <ContactSplitForm
       useInvertedBackground={false}
-      title="Ready to Start?"
+      title="OOui ready to start?"
       description="Join the waitlist or contact our support team today."
       inputs={[
         {
